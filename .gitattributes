@@ -1,0 +1,3 @@
+* text=auto eol=lf
+runtime/runtime-files.json -text whitespace=cr-at-eol
+versions/**/manifest.json -text whitespace=cr-at-eol

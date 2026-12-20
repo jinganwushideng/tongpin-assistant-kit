@@ -1,0 +1,2375 @@
+[
+  {
+    "path": "dotnet.exe",
+    "size": 167208,
+    "sha256": "64a0b49be5cce1c90c1d980fc195eb851be503fc6c66a314df5ccfd06308b0cd",
+    "package": "bootstrap",
+    "member": "dotnet.exe"
+  },
+  {
+    "path": "LICENSE.txt",
+    "size": 9519,
+    "sha256": "7f6839a61ce892b79c6549e2dc5a81fdbd240a0b260f8881216b45b7fda8b45d",
+    "package": "bootstrap",
+    "member": "LICENSE.txt"
+  },
+  {
+    "path": "ThirdPartyNotices.txt",
+    "size": 94576,
+    "sha256": "387f2a4d457d0885d65589c117dab1bb9f36f2b8e0dfdcf807855078b05f5450",
+    "package": "bootstrap",
+    "member": "ThirdPartyNotices.txt"
+  },
+  {
+    "path": "host/fxr/10.0.16/hostfxr.dll",
+    "size": 379688,
+    "sha256": "a9079f418d751ceb5242da26c18eebc902cf7d6a5f736cccaad0da050fd9ab12",
+    "package": "base",
+    "member": "runtimes/win-x64/native/hostfxr.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/.version",
+    "size": 51,
+    "sha256": "7932c3a67743e2baf0305ed3b267ccd64b0a8a13bba33123ed88e96479583303",
+    "package": "asp",
+    "member": "Microsoft.AspNetCore.App.versions.txt"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/aspnetcorev2_inprocess.dll",
+    "size": 392488,
+    "sha256": "c98618a0ad2b82cd8319990582dc39d93860aefa624f9ff9f28061e6ec10cedb",
+    "package": "asp",
+    "member": "runtimes/win-x64/native/aspnetcorev2_inprocess.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Antiforgery.dll",
+    "size": 120656,
+    "sha256": "dea2363f931062595b06ace478b8b141ba63afb60f315251959c43ba0619a350",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Antiforgery.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.App.deps.json",
+    "size": 23726,
+    "sha256": "5a10412e237b900073433c36c3ad00128fb3db008e34f902fdab73fc6466d0ee",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.App.deps.json"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.App.runtimeconfig.json",
+    "size": 185,
+    "sha256": "f36ffeeb7681bf51af6543358f8a8408e9691a0e85d82eb5cf69a3bea909d334",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.App.runtimeconfig.json"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Authentication.Abstractions.dll",
+    "size": 67408,
+    "sha256": "81279a8b1f4ffe98bf7b4c34b47ad0f34573bff00674abe9de3a7f57f83759fa",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Authentication.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Authentication.BearerToken.dll",
+    "size": 71464,
+    "sha256": "d8ceb3d23c39884188d481c6e3ddfe4a051ea7a723fefd925d2a774b6ebf340f",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Authentication.BearerToken.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Authentication.Cookies.dll",
+    "size": 116520,
+    "sha256": "8b89d7d37158464c644e5fcc6298361be4f78fd303c7d5d2f163f3600ff732e2",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Authentication.Cookies.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Authentication.Core.dll",
+    "size": 116520,
+    "sha256": "6b79d4fd7ce86ac7ee97a277c999b7c73094279293b9ea63fe85a284835008b9",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Authentication.Core.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Authentication.dll",
+    "size": 153424,
+    "sha256": "94f23b5d526ebcf4eb2644f1876d466451de015f64c5efabe5c87022422b5c84",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Authentication.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Authentication.OAuth.dll",
+    "size": 100136,
+    "sha256": "ef31c7f829008419b750eb2db3f68508d0ac5b0e0859e232de00932f1154472e",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Authentication.OAuth.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Authorization.dll",
+    "size": 120616,
+    "sha256": "87d05a065e47262eace7e07aa7efc545d676bcde7bbc267a010811c975ac2457",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Authorization.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Authorization.Policy.dll",
+    "size": 75560,
+    "sha256": "76c2388471b9b1adfb79616a958dac6a588cc40f9a063cfaa6d3e634c72d0c75",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Authorization.Policy.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Components.Authorization.dll",
+    "size": 63312,
+    "sha256": "7caf40d6cf9c696dc4d3c09dfe053f9b07c03930c8fb9d3c76276a1b74c7efb0",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Components.Authorization.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Components.dll",
+    "size": 952144,
+    "sha256": "88a68054624d62aa1643a5863441790670a7e02b43a7511f094094725910a1cb",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Components.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Components.Endpoints.dll",
+    "size": 706384,
+    "sha256": "337d31b1c2688cd4fdb8aff71a33ce27dc473139bbede951dadbbad0c065916c",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Components.Endpoints.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Components.Forms.dll",
+    "size": 104232,
+    "sha256": "a06864cff702b35ae36907f61b822881765d49f446cb608814a0df4c9b9fa292",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Components.Forms.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Components.Server.dll",
+    "size": 935720,
+    "sha256": "21290146eebf8677306fb6aafe404fbce7b926389535136aad0f638529c6f2f3",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Components.Server.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Components.Web.dll",
+    "size": 423760,
+    "sha256": "bc997081c2123638a5541d0f2ee594297ad190fcd713d4569abea98cebbe6af0",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Components.Web.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Connections.Abstractions.dll",
+    "size": 71464,
+    "sha256": "d9b5d7046652d751f05ef546dc670c52487b84dc4b0bba514c658fb460a51157",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Connections.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.CookiePolicy.dll",
+    "size": 55080,
+    "sha256": "9b33154e5dccb078a15f8ba250f8f305ffb5ae82d5bc499b83bd11d283ebd807",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.CookiePolicy.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Cors.dll",
+    "size": 91984,
+    "sha256": "3eb85a11b1c26d4054eb6eb4df78904f6cd681547970334ef93812bb82882ee8",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Cors.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Cryptography.Internal.dll",
+    "size": 108328,
+    "sha256": "b084841757db1db7f7ef188e8a5847ae926b26d0c54e5f61fee67e36dcd62ab3",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Cryptography.Internal.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Cryptography.KeyDerivation.dll",
+    "size": 46888,
+    "sha256": "28bd7cbf4d1b8ff9d8e2e78bad74fb5c606a1d533bbae038d9c0a174ac7e0dc4",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Cryptography.KeyDerivation.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.DataProtection.Abstractions.dll",
+    "size": 50984,
+    "sha256": "2ca10ad3576ac8714a2e3e1b7ade3c2ace7764420c62584762d742cfc48900fc",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.DataProtection.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.DataProtection.dll",
+    "size": 456488,
+    "sha256": "df72cabd014d93bbc3e879278e46ec100a60aad87e05057d796dfabb3a632060",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.DataProtection.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.DataProtection.Extensions.dll",
+    "size": 46928,
+    "sha256": "08347a58bc145c87f35e8358d39b7f0e56098ce7b8018b17346f549bb313c171",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.DataProtection.Extensions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Diagnostics.Abstractions.dll",
+    "size": 34640,
+    "sha256": "df7591b3cb3daa63a81ed09f21966b79d6e6323ba3897157437611545d1401b2",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Diagnostics.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Diagnostics.dll",
+    "size": 464680,
+    "sha256": "0779fe6b849a2dce84bdb94f1072fc1ee51a83818f3ece96c06a5fc86830e8c2",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Diagnostics.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Diagnostics.HealthChecks.dll",
+    "size": 50984,
+    "sha256": "6c804fec65a34aebd41bf82671489f2088f44f7cb829d4a25db470df44438ffb",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Diagnostics.HealthChecks.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.dll",
+    "size": 116560,
+    "sha256": "35131eade6a0bb7e1c598e5af80805e24d765bcf645c39368dc30d4b71c2707e",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.HostFiltering.dll",
+    "size": 50984,
+    "sha256": "c56aedb861e277ce5890490bb287740c9ce4c982b3ddcb2f5173d48e45716d16",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.HostFiltering.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Hosting.Abstractions.dll",
+    "size": 46888,
+    "sha256": "306b25482cdebddd07cabc9ea259481109be795664240e6e154622b29673c7ab",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Hosting.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Hosting.dll",
+    "size": 476968,
+    "sha256": "0453b29d2f75f90b7672b2c278648c747a0443872a09dbe022ae752ab5947648",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Hosting.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Hosting.Server.Abstractions.dll",
+    "size": 26408,
+    "sha256": "b1f6fd648ef41e3a8c3cb736c830e25765b16acb611d9e70a98aafaf53da51c7",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Hosting.Server.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Html.Abstractions.dll",
+    "size": 42832,
+    "sha256": "010102d11301da4b72455aaaf501fdeee80c7b6af87942898d1c302ad9b4eb68",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Html.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Http.Abstractions.dll",
+    "size": 325416,
+    "sha256": "f3f18706f6ad68ff88a187a25129ac6a09e86170bf8a12eb19f33250c57a89fe",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Http.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Http.Connections.Common.dll",
+    "size": 55080,
+    "sha256": "051880879d70f365593c57f2ee15c014db3f518f2a20ff3d5f822327d9b8ee47",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Http.Connections.Common.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Http.Connections.dll",
+    "size": 333648,
+    "sha256": "357712d1da343c1f5874a96ae4109e07e64ccd56dab565fcb4167e905865a935",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Http.Connections.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Http.dll",
+    "size": 300840,
+    "sha256": "4f76939ffed8b483943b630353b6d3e5de559c3f8cfd6c5d06ae7b3e1aa21616",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Http.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Http.Extensions.dll",
+    "size": 739112,
+    "sha256": "ec5736f1d498652f633cc6bb684d4cf0c68855eea930585ecc6ce4078e3a7773",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Http.Extensions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Http.Features.dll",
+    "size": 71464,
+    "sha256": "09327b4db0656e813059a492814e9efdb53a669d36505f8b6dd24f9f10290fd9",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Http.Features.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Http.Results.dll",
+    "size": 280360,
+    "sha256": "3780532ecf354ba29249c50c515f3ba5e3ddc9531ed96cb87d29178c7c4a7d90",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Http.Results.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.HttpLogging.dll",
+    "size": 202576,
+    "sha256": "c2699e38cf34d6789e2fa4bb099d1f936f3b2b5a810cbe88645cb9aa2dbf0c9c",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.HttpLogging.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.HttpOverrides.dll",
+    "size": 87888,
+    "sha256": "da008a180b03f64df2f682fe691b2f2d2152c1356741d85a781d451d4d5c62bd",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.HttpOverrides.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.HttpsPolicy.dll",
+    "size": 50984,
+    "sha256": "ee7d4a034084d33cd6e73a690900899858eb2e0a5e0fa8ac2bdfa6e0df51809b",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.HttpsPolicy.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Identity.dll",
+    "size": 1005392,
+    "sha256": "0b610262946ad1647901928f80d0031d224ccdaeea5af97b049270829e2b5638",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Identity.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Localization.dll",
+    "size": 67408,
+    "sha256": "6fe190c580ecc5e11573aebcaa1134def22d108e9b83853a35b17956cb2fdceb",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Localization.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Localization.Routing.dll",
+    "size": 30544,
+    "sha256": "2df95e7764ebb2fe353cea8a660c24b7a82f08cb3258d80c3f0e0ca91dad64d7",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Localization.Routing.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Metadata.dll",
+    "size": 16208,
+    "sha256": "9227ec0bae4a575e91b824aa8951aceab4a6198ae1d33a18fb5cba07b11ff541",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Metadata.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.Abstractions.dll",
+    "size": 268072,
+    "sha256": "291e488c3e11dc8264e557dfe0955e64044626b4d23c3586c6313b4a76ea0d6f",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.ApiExplorer.dll",
+    "size": 137000,
+    "sha256": "31ce138a911f02325017aef04ecdfcc46bc25e5f20f3ad1935913b8f1e30f2dc",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.ApiExplorer.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.Core.dll",
+    "size": 1931048,
+    "sha256": "d73ec38f2cef02c24e3cf0c30de0215af03f8f18b5d719e2a0374367a6c01061",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.Core.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.Cors.dll",
+    "size": 51024,
+    "sha256": "13926c8c9ac9efb5c25b8ee4403834421910b6091b831239ceb7d3182232379f",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.Cors.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.DataAnnotations.dll",
+    "size": 104232,
+    "sha256": "6cb873a5427d8afd7c6bb96a4338cd4c7307765d161dd60d771192c8fe67652a",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.DataAnnotations.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.dll",
+    "size": 42792,
+    "sha256": "88b192d808525fd98294c803a4223a6748f15dac9424422f9407992b7a35daa0",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.Formatters.Json.dll",
+    "size": 15656,
+    "sha256": "6ad4cab2116b4cf2b1003ca8190a0af343a9ade226f3c6367d0fb26728edf362",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.Formatters.Json.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.Formatters.Xml.dll",
+    "size": 116520,
+    "sha256": "28f2a895e3ccd1adf6f83f24bc3c930020c32f50dd22587133fc2056893cc577",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.Formatters.Xml.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.Localization.dll",
+    "size": 50984,
+    "sha256": "448bd10a79eebbdc140cebb66fdecd2c5ff22d23bf811505d6a60e54dbe4d821",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.Localization.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.Razor.dll",
+    "size": 239400,
+    "sha256": "d935b03b96374cc7ea15836861752f934faa941b770aead0eab082e1624ceae5",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.Razor.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.RazorPages.dll",
+    "size": 448296,
+    "sha256": "8ea11a9af1a6bb60cffbaa89b17c7eece62d9b10badd38bd14508ce6af7bb273",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.RazorPages.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.TagHelpers.dll",
+    "size": 284456,
+    "sha256": "8d3a0586b5676c41cdc1773feecc9c4d519ffcbf2e7b15cb76d4539064988eb5",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.TagHelpers.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Mvc.ViewFeatures.dll",
+    "size": 726864,
+    "sha256": "231fc7c10cb7e9911cabff0b4543b6a9dd6f9a2a46ea1c4ead1dfff21ddb785a",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Mvc.ViewFeatures.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.OutputCaching.dll",
+    "size": 255824,
+    "sha256": "2dac0c42c8cdeb03f76be1efc811cc33dc4ddfef6f20d773f5096f4ceb17365a",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.OutputCaching.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.RateLimiting.dll",
+    "size": 108368,
+    "sha256": "907093a246820a4c07541dc2c4e8cbf56d477f5cd652f8bc5b7695bb10e19bd2",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.RateLimiting.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Razor.dll",
+    "size": 67368,
+    "sha256": "d7a8f6c992a5fcf5fae0d71c79ad0199bdd4f431027983a49f978e4e769ff1ef",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Razor.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Razor.Runtime.dll",
+    "size": 75560,
+    "sha256": "e2d049ccbb2fcd20ab4d6938053ed897748ae7c1ab30a3b4cdd79dfe93d1d59f",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Razor.Runtime.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.RequestDecompression.dll",
+    "size": 50984,
+    "sha256": "764955de0175e5087b3b7e3807a460a7039d9b3b6259c8139c82a3f5f75b0794",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.RequestDecompression.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.ResponseCaching.Abstractions.dll",
+    "size": 16208,
+    "sha256": "d2dfe071e40388a21e9d9f7adbdae68fe07b39d343a9256ea39af2347d370734",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.ResponseCaching.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.ResponseCaching.dll",
+    "size": 149288,
+    "sha256": "0f1bd29406bd4376bacea4278c109a8d6a1a4a79a7c9f8eb119e0a626e2f1227",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.ResponseCaching.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.ResponseCompression.dll",
+    "size": 79656,
+    "sha256": "68f942fbe30c6e488e12ade296527267e21cf62d52766fefb60a4496b2a7cd14",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.ResponseCompression.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Rewrite.dll",
+    "size": 214864,
+    "sha256": "08859f6a43414f3264c8d75938f5c91e4a2b5f42052d97fcd1beabeafe6a9238",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Rewrite.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Routing.Abstractions.dll",
+    "size": 59176,
+    "sha256": "d75a157e79594b01ff82e70bbc238c9a5616231b618be0083d4e0c623db059d3",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Routing.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Routing.dll",
+    "size": 861992,
+    "sha256": "f9af4317a03e5c5d1019f42a2f42c9e2c79b7380816a32a2b695ec0e77b9178e",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Routing.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Server.HttpSys.dll",
+    "size": 816976,
+    "sha256": "65057e970a18b54e12a033329549ffe4a8f5e232f9a2487b562c1ff79d8f5168",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Server.HttpSys.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Server.IIS.dll",
+    "size": 673616,
+    "sha256": "8092df566e6aefa5fc1d0cd5f79503376b365607d0ddbce10e1b080a51c1ce6d",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Server.IIS.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Server.IISIntegration.dll",
+    "size": 50984,
+    "sha256": "d48aa3edc0aaea77139c296c5e2c3abb647cdaabe2cf64a0d87101604c2a6595",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Server.IISIntegration.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Server.Kestrel.Core.dll",
+    "size": 2369320,
+    "sha256": "8ab95ee2e10cd05be054d7dd6fac3e5749e42d93b74221879ba37db3e43d4126",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Server.Kestrel.Core.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Server.Kestrel.dll",
+    "size": 34600,
+    "sha256": "61c4707e4bb1244d15ae348e0147238975fd329689456aef2e6492debe27c7c8",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Server.Kestrel.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll",
+    "size": 157480,
+    "sha256": "8e6aaf650ebdf9ff00f9641ff016f13de10d556616c445b585c5c0fb25083864",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll",
+    "size": 247592,
+    "sha256": "89e1ea3c8412dc45b3f091b3f2ae069924c1e72a46c4688fac27e50d2a805d12",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll",
+    "size": 137040,
+    "sha256": "d60704ca81374f3a134eecc390dd47f9c16b53b3f9c7ab7251441546158be462",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.Session.dll",
+    "size": 87848,
+    "sha256": "1bd345276ad0cf9eee3f85b92c349b5d998de1f6ad9dd2efea6de6fa58cf177f",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.Session.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.SignalR.Common.dll",
+    "size": 87888,
+    "sha256": "1a5c4e408f7250e891578fd1a02f42477ac0b854275731eb3857e60d683c2357",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.SignalR.Common.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.SignalR.Core.dll",
+    "size": 530256,
+    "sha256": "16d2fe20b7629d8519ec73862e11a8cf4fedb908a010417afd23233264a6731c",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.SignalR.Core.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.SignalR.dll",
+    "size": 38736,
+    "sha256": "251823e7a644583c6ad01aff7116a3a6577de5bce515c4c8e406db4f9c074c9e",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.SignalR.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.SignalR.Protocols.Json.dll",
+    "size": 83792,
+    "sha256": "defd8f9baccd2b83db7c535f9b3fff963562f1a5844ad2d67c0630fc10e442cc",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.SignalR.Protocols.Json.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.StaticAssets.dll",
+    "size": 194344,
+    "sha256": "9d1fa4bc8468dd5c6c84818b64b5ea98086d56ec24bf2ed7ab1301012cdb4029",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.StaticAssets.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.StaticFiles.dll",
+    "size": 161616,
+    "sha256": "0df60a87639d5d03a326a2ec7b04f641b0877ba4d654f667fbef1bea53a2ddd4",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.StaticFiles.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.WebSockets.dll",
+    "size": 79656,
+    "sha256": "6de0fbc1594ee0f9247b971549578a07fdc007a3b7f03af3933b08ca85f33a61",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.WebSockets.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.WebUtilities.dll",
+    "size": 259880,
+    "sha256": "ceb0650c2c29c6cffb2a9e34eae3c0f28be6543dc039745d4f256e48e5b21b28",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.AspNetCore.WebUtilities.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Caching.Abstractions.dll",
+    "size": 75600,
+    "sha256": "471e8ef42cb937d418b93eb3903421986fe8d2e17e141199ffe7c8bce615b2e8",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Caching.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Caching.Memory.dll",
+    "size": 100176,
+    "sha256": "1f2c08447b5b2805bced57a488b4a8140fcfecddc2aff0ee3fadb01d540e9ba6",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Caching.Memory.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Configuration.Abstractions.dll",
+    "size": 46888,
+    "sha256": "62e69db88cb2c01d2d1b580a42ed8e1bc8cddf22ae5636bb14398697508f90d9",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Configuration.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Configuration.Binder.dll",
+    "size": 87888,
+    "sha256": "9d564941c503e2716ebfa5eb35592d551a18c5b790ac1cfd524efa3e92616a8e",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Configuration.Binder.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Configuration.CommandLine.dll",
+    "size": 46888,
+    "sha256": "78edfdfab24595b59a4d2b44c05785f42d0e2e2ee117cb4f77fbfe876a8f6981",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Configuration.CommandLine.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Configuration.dll",
+    "size": 91984,
+    "sha256": "0d0143b64078e1c0c66eeb3a94d508453148fee440b597210a18799e242505f0",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Configuration.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Configuration.EnvironmentVariables.dll",
+    "size": 42792,
+    "sha256": "8a092165cfa724c9a14d61337152996d939e75a47c72062865d76595b3c2ef68",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Configuration.EnvironmentVariables.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Configuration.FileExtensions.dll",
+    "size": 50984,
+    "sha256": "89a402cfc45807a0beb83c64dbd5171bd0a15b1648c6ba58692ebb462baf472e",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Configuration.FileExtensions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Configuration.Ini.dll",
+    "size": 46928,
+    "sha256": "64230fa389d4fffa9f189d1b1f6a160b24e00411fc21bd236160065fe163fe2d",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Configuration.Ini.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Configuration.Json.dll",
+    "size": 51024,
+    "sha256": "26cdd4739808a0c548d36f2c453758f5432a2a33a3c2abe66057c6bd906f972f",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Configuration.Json.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Configuration.KeyPerFile.dll",
+    "size": 38696,
+    "sha256": "a94b66928e16ff451a4acef8b1a3f063f88479ecd7fa1d0f32b9385f3da78a24",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Configuration.KeyPerFile.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Configuration.UserSecrets.dll",
+    "size": 46928,
+    "sha256": "2dbad539725b016e4b4dad82f253d81d122b3077fdd5f0f26e9a2b71bd277770",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Configuration.UserSecrets.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Configuration.Xml.dll",
+    "size": 63312,
+    "sha256": "f7c7a2c4a3ae70b9c3f2a83b9acfea0b6ca619cd463e6c5dbb7dab8197a93c5e",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Configuration.Xml.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+    "size": 141136,
+    "sha256": "3837468349d7ec324fa4fda8e0c4d9dba5a4e1e315e47228f38639af916e99e0",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.DependencyInjection.dll",
+    "size": 227112,
+    "sha256": "17c7327607451313f61955f429fd60bed6031383335459f2a9b6eb78f21fb957",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.DependencyInjection.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Diagnostics.Abstractions.dll",
+    "size": 51024,
+    "sha256": "100ae8a3b7128544e9ef2b5a2d14d60b22cc937c7472ebcf3e9b051a58709e24",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Diagnostics.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Diagnostics.dll",
+    "size": 71504,
+    "sha256": "2f6055870c04a8ba3da6d7fd4360d8247c13309eb3f835146eb1ee962ee031b2",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Diagnostics.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll",
+    "size": 42832,
+    "sha256": "9fc6e9fb76c72cb7aaf5209aac20359e56326434b6f79d9b11735081127184b3",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Diagnostics.HealthChecks.dll",
+    "size": 108368,
+    "sha256": "34037f8a372ef12585d34a8af86f6b73485570d6c8506d52f2e240abc2c5af04",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Diagnostics.HealthChecks.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Features.dll",
+    "size": 46888,
+    "sha256": "c11493db1e5e57f30e00f11c22b03413c5f7249c8d2f9ecf736ca1865bc123e9",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Features.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.FileProviders.Abstractions.dll",
+    "size": 38696,
+    "sha256": "1211469d3096d467ef9bb713bc925bdff18102370a55b392ed7bc194a107544f",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.FileProviders.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.FileProviders.Composite.dll",
+    "size": 34640,
+    "sha256": "f4e444c9e1c50963aa5a0e77487dafa9af1b0a71eb4d4c6f776e985777df44ff",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.FileProviders.Composite.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.FileProviders.Embedded.dll",
+    "size": 71504,
+    "sha256": "d6c5cabad454fda15682670f308bdadabbbfb03b00f09d0429d143a6683e6203",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.FileProviders.Embedded.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.FileProviders.Physical.dll",
+    "size": 91984,
+    "sha256": "0225716cdd9f914e5c03ba8a6810b79f62e9d7c6d6c38e08bdcb12fbaf4f9971",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.FileProviders.Physical.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.FileSystemGlobbing.dll",
+    "size": 100136,
+    "sha256": "97d38812dac06687c44ab81847c26cea2d58f7e148e0f80c4f8da170bd2c8951",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.FileSystemGlobbing.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Hosting.Abstractions.dll",
+    "size": 79696,
+    "sha256": "21b87677c86eb6294e09799f33650bc41aaeba3cdbae4915b099b97f6665f65f",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Hosting.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Hosting.dll",
+    "size": 149288,
+    "sha256": "9bb6c6b574dc2bd3e23c59067bb40ca88f2236be84bd892df011f18488296706",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Hosting.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Http.dll",
+    "size": 198440,
+    "sha256": "db0906f1e219c2b7e79530bd8e2e26c6a754d6ff0c244f5969dc9e3a4fc9cf4c",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Http.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Identity.Core.dll",
+    "size": 538448,
+    "sha256": "c41c25be71499e0aa422fadae016e4663c6bf4a1ca0b04ffd03382b7d9034b34",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Identity.Core.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Identity.Stores.dll",
+    "size": 87848,
+    "sha256": "52fc1733d77caa246f0bf5a453b1499112c3a130ce4135be4ac5963a579b6788",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Identity.Stores.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Localization.Abstractions.dll",
+    "size": 34600,
+    "sha256": "0238ecb5fae5d2a29f12d7cccb43740c323658d6c588fbc5f6dec9598af90ef1",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Localization.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Localization.dll",
+    "size": 59176,
+    "sha256": "5d09dfeff13d363e148595f1689278b44c9f69421820468139b2008b4fdf8ccc",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Localization.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Logging.Abstractions.dll",
+    "size": 153384,
+    "sha256": "90cf34703e3ca7067697e7bb4e84b61bf30327cc27620ce96c7de536ecba4636",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Logging.Configuration.dll",
+    "size": 46888,
+    "sha256": "d5c5bba628d978bfc880286dee09e0e430d500c30f8212dca032d9ca89b26811",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Logging.Configuration.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Logging.Console.dll",
+    "size": 165672,
+    "sha256": "7211bd173093fdd9acdc398da2dbae5b3adad7582d61676a401ec931c597227c",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Logging.Console.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Logging.Debug.dll",
+    "size": 34600,
+    "sha256": "466406936c269f5f67272df66b2c445e0db1e24ac1497f7bd1d9d73e47f6553f",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Logging.Debug.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Logging.dll",
+    "size": 100136,
+    "sha256": "96bf70f469f0e92ed382aa685f778de33ef44d21de5b8e8ec5f9047b874b8dba",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Logging.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Logging.EventLog.dll",
+    "size": 46888,
+    "sha256": "f98fff5202aeb936b0e7fa2c23688414ece388d23c099beff346cea1a938dc0e",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Logging.EventLog.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Logging.EventSource.dll",
+    "size": 63272,
+    "sha256": "4eb6e62de25549ee65e57b9e1e2f8d6249dfe165eafd0085268b0ffe261abb63",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Logging.EventSource.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Logging.TraceSource.dll",
+    "size": 38696,
+    "sha256": "587d01ee8881348c164a938393191ea690ccf92487b8e999b0edda8922ed6368",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Logging.TraceSource.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.ObjectPool.dll",
+    "size": 42792,
+    "sha256": "0352d0c1fd1092d0513ba94559c5ee803f656e21ffd15a4ff7f904ca26d1e9a5",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.ObjectPool.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Options.ConfigurationExtensions.dll",
+    "size": 38696,
+    "sha256": "2b8c5ea5281757f48fd782d89c55e81609ea7e3863d4de30416d52f913a2f10f",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Options.DataAnnotations.dll",
+    "size": 38696,
+    "sha256": "33a1fed051f778babd0387584e54f06a42c9c5d0ad977b3e483cd1efaba64d30",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Options.DataAnnotations.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Options.dll",
+    "size": 141096,
+    "sha256": "811f5772bd48b06bbc7fc089676ad69a1f61ae4aa7abf82e5ac93cd7ad09f6c0",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Options.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Primitives.dll",
+    "size": 83752,
+    "sha256": "b1b729300f1045ecf47eff8751a5079f97abb3bf41ab09ed0b1212d0fa670c49",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Primitives.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.Validation.dll",
+    "size": 87848,
+    "sha256": "43395ab9960d0b994f16a2f19a2dc80c7a00bf436b3d4473db20fbbb02dc5c95",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.Validation.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Extensions.WebEncoders.dll",
+    "size": 38696,
+    "sha256": "465d11842f0f3671c089969c6da3c94f2b9b12cc7babdc9c16fda206470a9aa9",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Extensions.WebEncoders.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.JSInterop.dll",
+    "size": 169808,
+    "sha256": "dac270afb115d7fb554482a533891e469e33cfe738d0fa28e1ed0c8504d5118c",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.JSInterop.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.Net.Http.Headers.dll",
+    "size": 218960,
+    "sha256": "005fd69973c6001ffab4a275dc06a0ac48003de36fd6eee7337e27790207f4af",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Net.Http.Headers.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/System.Diagnostics.EventLog.dll",
+    "size": 366416,
+    "sha256": "6fa553144364b924c1335fb0501d159abe2d9421089f9258051eee4c214ea0db",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/System.Diagnostics.EventLog.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/System.Diagnostics.EventLog.Messages.dll",
+    "size": 800552,
+    "sha256": "7b07c457393ef085e7e5a8572203527be133953a681f45e733e2c7480cd38c75",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/System.Diagnostics.EventLog.Messages.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/System.Formats.Cbor.dll",
+    "size": 177960,
+    "sha256": "fa9d37dbf7260408490369018c16f9321cbcd9d2a14fbc0b920d8a9803ad1ead",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/System.Formats.Cbor.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/System.Security.Cryptography.Pkcs.dll",
+    "size": 775976,
+    "sha256": "d5672ce2e042982ca9a0492da28b84bcedc6f8f823b2c70c5498a438c2c38e15",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Cryptography.Pkcs.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/System.Security.Cryptography.Xml.dll",
+    "size": 472872,
+    "sha256": "258fb323169f2f1e20a1541c17abaac8643b553530b8853cca6c32c99fad6e37",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Cryptography.Xml.dll"
+  },
+  {
+    "path": "shared/Microsoft.AspNetCore.App/10.0.16/System.Threading.RateLimiting.dll",
+    "size": 169768,
+    "sha256": "adae2b06820ccb6465138f061f441ee64a2a464a1ff466cb4747736143ca8cf8",
+    "package": "asp",
+    "member": "runtimes/win-x64/lib/net10.0/System.Threading.RateLimiting.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/.version",
+    "size": 51,
+    "sha256": "7932c3a67743e2baf0305ed3b267ccd64b0a8a13bba33123ed88e96479583303",
+    "package": "asp",
+    "member": "Microsoft.AspNetCore.App.versions.txt"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/clretwrc.dll",
+    "size": 317736,
+    "sha256": "d55e23d2fb938a6884bb35fdab1bac08d1022c152b8fd6cc6b3221f746188386",
+    "package": "base",
+    "member": "runtimes/win-x64/native/clretwrc.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/clrgc.dll",
+    "size": 674600,
+    "sha256": "0bcfa6346379d470738bd8bbe84be02c65d39b2513238bf26cbf16b3f0fe6174",
+    "package": "base",
+    "member": "runtimes/win-x64/native/clrgc.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/clrgcexp.dll",
+    "size": 712488,
+    "sha256": "48486f2d657dadce32d85b7c00646848b9a0e4f492f44f3af752f9fd0f7ffc53",
+    "package": "base",
+    "member": "runtimes/win-x64/native/clrgcexp.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/clrjit.dll",
+    "size": 2096424,
+    "sha256": "6cf6baa059419173a82f5b22b683251779e4547ec27bc22f145373f3346255a4",
+    "package": "base",
+    "member": "runtimes/win-x64/native/clrjit.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/coreclr.dll",
+    "size": 4614440,
+    "sha256": "14e0754bf3a6ac6643d16b1813ac716eb20193ec741e2614c73f1b6e3b4495b2",
+    "package": "base",
+    "member": "runtimes/win-x64/native/coreclr.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/createdump.exe",
+    "size": 71552,
+    "sha256": "0e953b660d7785b61bb344f45ff9a43a52d795c90295cb04a4fae6f7c13ff2aa",
+    "package": "base",
+    "member": "runtimes/win-x64/native/createdump.exe"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/hostpolicy.dll",
+    "size": 378704,
+    "sha256": "b73a6a481080d43c40aa2dcb23fa77af724c1061c8174fed8ab84f87519da703",
+    "package": "base",
+    "member": "runtimes/win-x64/native/hostpolicy.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/Microsoft.CSharp.dll",
+    "size": 980816,
+    "sha256": "e209baeb95a055d6cb63348e1b27c86b7a7dd8fb064bc81cec25aff477b1d5c6",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.CSharp.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/Microsoft.DiaSymReader.Native.amd64.dll",
+    "size": 2387256,
+    "sha256": "ad3e85687b8d2d2eb09d1f097fdf7095372dbb044db5b64179f2d4b8024fed2b",
+    "package": "base",
+    "member": "runtimes/win-x64/native/Microsoft.DiaSymReader.Native.amd64.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/Microsoft.NETCore.App.deps.json",
+    "size": 29720,
+    "sha256": "c7d277aaec1bbe0d35b78f9a08aba239cda71df90ab07642685cf1ae65a8a081",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.NETCore.App.deps.json"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/Microsoft.NETCore.App.runtimeconfig.json",
+    "size": 54,
+    "sha256": "31c8ce517cddc0deaceb26b5dff6ba5df55ac4e06e9afd0026e51faca23dc8a4",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.NETCore.App.runtimeconfig.json"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/Microsoft.VisualBasic.Core.dll",
+    "size": 1193808,
+    "sha256": "f7421442e4f1a8278d85840a8dd52bfe4e731496ab08cff6122a784cdbdb4430",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.VisualBasic.Core.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/Microsoft.VisualBasic.dll",
+    "size": 17192,
+    "sha256": "5c30e371c2ec2713280f3219e4e2e2bc1ecc5cfe3fd2bb18228dea651d18b0a2",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.VisualBasic.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/Microsoft.Win32.Primitives.dll",
+    "size": 15696,
+    "sha256": "83cc64c6dfcc07bf7e4ce36b7da361ccd8dfe9829f7a880a63681dcfadd3ba19",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Win32.Primitives.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/Microsoft.Win32.Registry.dll",
+    "size": 116520,
+    "sha256": "8ce4ac292dd21402d7c1e577dbb74ccecf8f3354a72d14df20be57f80cee37cf",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/Microsoft.Win32.Registry.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/mscordaccore.dll",
+    "size": 1356120,
+    "sha256": "2148bcf82ee5cb627084cefcf6d5a7545ddcfade2da273d8344cc1d5237ef398",
+    "package": "base",
+    "member": "runtimes/win-x64/native/mscordaccore_amd64_amd64_10.0.1626.57010.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/mscordaccore_amd64_amd64_10.0.1626.57010.dll",
+    "size": 1356120,
+    "sha256": "2148bcf82ee5cb627084cefcf6d5a7545ddcfade2da273d8344cc1d5237ef398",
+    "package": "base",
+    "member": "runtimes/win-x64/native/mscordaccore_amd64_amd64_10.0.1626.57010.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/mscordbi.dll",
+    "size": 1237336,
+    "sha256": "276484373714cea887e57bd314811858d93defda68aa9a1ca8321894b331142e",
+    "package": "base",
+    "member": "runtimes/win-x64/native/mscordbi.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/mscorlib.dll",
+    "size": 59728,
+    "sha256": "9ec7e7e093be24e33a61d9c2632200c6cb8790c5401e357c7d090bffe83223e4",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/mscorlib.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/mscorrc.dll",
+    "size": 133968,
+    "sha256": "f2a55cf25144049cdf78d55e02803ffc2d4fc6071b3cc316dabb27dcbd10422b",
+    "package": "base",
+    "member": "runtimes/win-x64/native/mscorrc.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/msquic.dll",
+    "size": 540456,
+    "sha256": "5048afe18f0269735b89913785eee8bc4b33f43dc6341e5a639f30fdae18fcee",
+    "package": "base",
+    "member": "runtimes/win-x64/native/msquic.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/netstandard.dll",
+    "size": 100648,
+    "sha256": "8ca03b8bb720759bf85c4ff454409b5d78677dbdfff54b21896c0b12f074ee01",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/netstandard.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.AppContext.dll",
+    "size": 15184,
+    "sha256": "fa23d5bf0d32953e2a2e9a55198b3868fbfa3aa30b459e56705d6e99e511abed",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.AppContext.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Buffers.dll",
+    "size": 15144,
+    "sha256": "1e81a9ae5ebb45fb4e3df6cd6f519a82340585d5a124b30df5aedbc6f4837856",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Buffers.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Collections.Concurrent.dll",
+    "size": 231208,
+    "sha256": "5528882dc3090618d071156bef03439fc44a9c48c2843466295be5b392d5c6e0",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Collections.Concurrent.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Collections.dll",
+    "size": 296744,
+    "sha256": "03ca65abea677dd8140433d2a442975ea211718cec4bb55aaf11259866a31f4b",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Collections.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Collections.Immutable.dll",
+    "size": 976720,
+    "sha256": "b31dcba78ba0237365a41e8177eaa5c8c87f5b6cfe1fa7affafe0fdc64203794",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Collections.Immutable.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Collections.NonGeneric.dll",
+    "size": 104232,
+    "sha256": "2cb7f80108e8bbbe44e3c7fd319f6c63735b662d4f2dbe078d115988bf3ab122",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Collections.NonGeneric.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Collections.Specialized.dll",
+    "size": 104232,
+    "sha256": "f96241cf3a366a04abf89c841770fdc138c19040d6ebaa1365e1d56819a097bf",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Collections.Specialized.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.ComponentModel.Annotations.dll",
+    "size": 198480,
+    "sha256": "497e259a2ca694f2f53699dabc7239ba4ffb1eab0f45b8813e398d91bbf321e7",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.ComponentModel.Annotations.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.ComponentModel.DataAnnotations.dll",
+    "size": 16680,
+    "sha256": "dd51606572ed81f73fcffc7534e31c72410e8e4447b10f66151ce456134f4425",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.ComponentModel.DataAnnotations.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.ComponentModel.dll",
+    "size": 30504,
+    "sha256": "f8ff570fcccc9265e29edd8037f6d13c3f9c249a3e96e8229ff36afa8db83079",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.ComponentModel.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.ComponentModel.EventBasedAsync.dll",
+    "size": 46888,
+    "sha256": "130dbc5feb16b2a0c538cc9eafead9c393e08b7dc708b9d8ecd103944fb9b58b",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.ComponentModel.EventBasedAsync.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.ComponentModel.Primitives.dll",
+    "size": 79656,
+    "sha256": "ef7025629e6ed49b6c2938f87e518e3088de6fd9eadb9f3516ce0892a098ad5f",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.ComponentModel.Primitives.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.ComponentModel.TypeConverter.dll",
+    "size": 767784,
+    "sha256": "25d9cc8cbfa61ab89ad3422cd074539cef2277ee7ef11a69bf2d279436b7afca",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.ComponentModel.TypeConverter.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Configuration.dll",
+    "size": 19280,
+    "sha256": "44a087e04382959d23d5c899f33b060abd172eb98aa70821168666aa4e95ba4e",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Configuration.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Console.dll",
+    "size": 169768,
+    "sha256": "46531dcef43c38a8366337624c76850521f24a57284bd55bea928c92b2f1d172",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Console.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Core.dll",
+    "size": 23376,
+    "sha256": "aeeec25b38cb0197d81008b9b1c4fe7738e364743694ab5d3450f47be8fbfbc6",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Core.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Data.Common.dll",
+    "size": 2770768,
+    "sha256": "d430c1594902c278a1583666b57da768913cccbeb3f2f2db5499aefb2df39848",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Data.Common.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Data.DataSetExtensions.dll",
+    "size": 15656,
+    "sha256": "2956a83be929b5fcfe10cf0cde2f79d09f83a988994d3e1cbbd6ef7bd759f7ea",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Data.DataSetExtensions.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Data.dll",
+    "size": 25384,
+    "sha256": "2745d5413bb07a16fc51d2a4442e1d48798592f5373d390d0d2167248767f884",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Data.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Diagnostics.Contracts.dll",
+    "size": 16208,
+    "sha256": "b0048f39834ca39a1bf75d8a368b97d52a0f0af51f92ea5077f8bf40a14e39bb",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Diagnostics.Contracts.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Diagnostics.Debug.dll",
+    "size": 15656,
+    "sha256": "f265f0031ceb65ff9e536676fec7fdab4ef25cce74ac96736a291e45490186ad",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Diagnostics.Debug.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Diagnostics.DiagnosticSource.dll",
+    "size": 501584,
+    "sha256": "f850af792eb64e6ca88eca83d0cabafbe50d22469e00cf1613a42c5f474e793d",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Diagnostics.DiagnosticSource.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Diagnostics.FileVersionInfo.dll",
+    "size": 46888,
+    "sha256": "83ecc1fcbd27a97e1ca00368114b3d0704a98ddd3e326390dc36023321d57bac",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Diagnostics.FileVersionInfo.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Diagnostics.Process.dll",
+    "size": 329512,
+    "sha256": "e808948fabbb164ee7f0640a42c3c758a4ca9995f4527c68fe6d4becb34f1d75",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Diagnostics.Process.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Diagnostics.StackTrace.dll",
+    "size": 46888,
+    "sha256": "4749b8b59ff8a684e2a1844b0489ffc11fcce8c730f8ca994d0a136ad6a0b138",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Diagnostics.StackTrace.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Diagnostics.TextWriterTraceListener.dll",
+    "size": 67368,
+    "sha256": "a2dbdb3d7b07efa08fd2c5bad0d52c6d60764f996b1609fc89092c92796cee57",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Diagnostics.TextWriterTraceListener.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Diagnostics.Tools.dll",
+    "size": 15184,
+    "sha256": "07447d74e9bb6c659fa8f7c1cb20f2dffba518edfb4317f50cb2ae12a5ab75e9",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Diagnostics.Tools.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Diagnostics.TraceSource.dll",
+    "size": 141096,
+    "sha256": "f58440007686dfdfb7ba0088a827a08d300b90ebb7668dd25522d61729e9880c",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Diagnostics.TraceSource.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Diagnostics.Tracing.dll",
+    "size": 16208,
+    "sha256": "26dd758071c50639de2872e1ec76abb09f8deba0f5e58a463656e131dbe27fa7",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Diagnostics.Tracing.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.dll",
+    "size": 50472,
+    "sha256": "afb880bb17cfa3d6bbdf0221f1f5dfafd829f20074bb1d2381297a5dfc688aaa",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Drawing.dll",
+    "size": 20304,
+    "sha256": "4a1c2d08af3ade04a2f5003621ead05d223fcb0608e699e8764c2dfd8597b527",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Drawing.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Drawing.Primitives.dll",
+    "size": 132904,
+    "sha256": "2a16e96a70c91d82cb83a0c626eb9adcef776c3d2f32fddd0751e4f5afaab0b7",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Drawing.Primitives.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Dynamic.Runtime.dll",
+    "size": 16168,
+    "sha256": "d59142eb7874ff61edbd925cf0b3cb232db66b9e2eeb440375fe0477219cd3cb",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Dynamic.Runtime.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Formats.Asn1.dll",
+    "size": 239400,
+    "sha256": "75afb94d53d64ed078ae37ed3dd5ebdbc5afe8b3a1c9df42237dbba7ca8d3a8e",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Formats.Asn1.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Formats.Tar.dll",
+    "size": 288592,
+    "sha256": "5d26e8a4e5e3a2845d89e387ed20a0589efe8daa9e3485727339522da2c8442e",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Formats.Tar.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Globalization.Calendars.dll",
+    "size": 15696,
+    "sha256": "2ec13077b0d8f12ba62928008f766ee9c6eba8fd079803a0ec82df3adb7715d7",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Globalization.Calendars.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Globalization.dll",
+    "size": 15696,
+    "sha256": "c932079634fa0b639f68a175867340d5e4bfacb4ebc1120d45fe975692a95ddb",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Globalization.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Globalization.Extensions.dll",
+    "size": 15144,
+    "sha256": "fe0d21644443eb4ca3afa2cd63bfec2ff52c1c9f7cc320c9d11a54e06fd68fe9",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Globalization.Extensions.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.Compression.Brotli.dll",
+    "size": 83752,
+    "sha256": "1fbc4ec143927a1c1ba6bf3239b6e5bb020a58d5e7f680b2a2ec56fd40e174c5",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.Compression.Brotli.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.Compression.dll",
+    "size": 419624,
+    "sha256": "e13b6be96376a948a3fd05318353c242169b51763c8cc5069361097a9614c721",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.Compression.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.Compression.FileSystem.dll",
+    "size": 15144,
+    "sha256": "ea5f4bd2c8f8d36205ff3f6fdc306d663ff615e9b0c2f5fd522ad444b46bb6ed",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.Compression.FileSystem.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.Compression.Native.dll",
+    "size": 937256,
+    "sha256": "3c17f42613bd621ea4b32987154296d86924c275ee2bc2a762c4d465f34aafa9",
+    "package": "base",
+    "member": "runtimes/win-x64/native/System.IO.Compression.Native.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.Compression.ZipFile.dll",
+    "size": 100136,
+    "sha256": "7b8ab722f2f680492bec59a1fbe0f111eb2bf79c0a61b8196714e71f09682f12",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.Compression.ZipFile.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.dll",
+    "size": 15656,
+    "sha256": "13c850a16961ceb9441c44b7737aacc5913c7c3c2b36e634dbad701455d12e21",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.FileSystem.AccessControl.dll",
+    "size": 104232,
+    "sha256": "1a31770c73108746e92d1c65e714db52b669c7b3addeb1632df0deefa302d7e7",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.FileSystem.AccessControl.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.FileSystem.dll",
+    "size": 15656,
+    "sha256": "d084eae5b64ff348338380f8ffa5d65a896cc403ad66f77119b6f85c68db5cd7",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.FileSystem.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.FileSystem.DriveInfo.dll",
+    "size": 55080,
+    "sha256": "da1a22122a69b46b3cc403934825f438ff2bd2961436e02b16b4f15be9fd97b3",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.FileSystem.DriveInfo.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.FileSystem.Primitives.dll",
+    "size": 15144,
+    "sha256": "5ebd12617531acec382d9380e62cab5cd2044fea13bec0642ef2b87113baf60e",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.FileSystem.Primitives.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.FileSystem.Watcher.dll",
+    "size": 87848,
+    "sha256": "0ef594489e78fb209d8369c28d3ce809128b69fcf856ee60f7c465169cb45d9f",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.FileSystem.Watcher.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.IsolatedStorage.dll",
+    "size": 87848,
+    "sha256": "d432160e04222e4eeff15a1c5203ff90c5664f33d3ae9d1d72417aa227829c2a",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.IsolatedStorage.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.MemoryMappedFiles.dll",
+    "size": 83752,
+    "sha256": "f54442b701582413449ae71ef54352242df12090260c971b34e847020c0de493",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.MemoryMappedFiles.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.Pipelines.dll",
+    "size": 190248,
+    "sha256": "a8b24149b2471f235cdbfa6625a5f2de06a2abc514201576a72c720a2e93db70",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.Pipelines.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.Pipes.AccessControl.dll",
+    "size": 15656,
+    "sha256": "a5682151c3a757572fa76d844b8692f88ede5c41f96342ef845536527c66f40d",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.Pipes.AccessControl.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.Pipes.dll",
+    "size": 165672,
+    "sha256": "e111e64f951ff9ba2145f881cf8894c9ff818d32e0c7676eed4de4dc48ef7d3a",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.Pipes.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.IO.UnmanagedMemoryStream.dll",
+    "size": 15656,
+    "sha256": "06690654c707a72d49fec11020f68584dafe775091880256b52f479d627f275b",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.IO.UnmanagedMemoryStream.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Linq.AsyncEnumerable.dll",
+    "size": 1292072,
+    "sha256": "fe30f7b284e4134485345056b49e01844221fdf41b106082bb2f478077ec7058",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Linq.AsyncEnumerable.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Linq.dll",
+    "size": 698152,
+    "sha256": "ca7fb3dbcde733396ae6883b07bbd832710945e27e04e3f4245152686e5c3266",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Linq.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Linq.Expressions.dll",
+    "size": 3639080,
+    "sha256": "890debe4c48fedd0bed2d0aaa5b49abd306a2e66fbabadd0337a0775bb18134e",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Linq.Expressions.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Linq.Parallel.dll",
+    "size": 776016,
+    "sha256": "b7e370c551e535272c010674aa5778e72c8243f24612407b4c42ec2709a500b1",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Linq.Parallel.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Linq.Queryable.dll",
+    "size": 182056,
+    "sha256": "1e860d06cb56f21520e6485443807d89ca13726ce092fecbde9ac08e5026ccdf",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Linq.Queryable.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Memory.dll",
+    "size": 161576,
+    "sha256": "a1b4d2d9f208c01d99c725f6f4b0ce6b81e60824d45915290e80e69bbd57e0c8",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Memory.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.dll",
+    "size": 17192,
+    "sha256": "b537561599489bc5616dea5ad35e2f54be1219a1804be8893d411c80dc689b2f",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.Http.dll",
+    "size": 1746728,
+    "sha256": "4f69c7ade1f2cb25f4058d303f45113fd43a5c3ccecae272ac82b7c05b390f6a",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.Http.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.Http.Json.dll",
+    "size": 128808,
+    "sha256": "94d44207d00ea6e867c5aedcdb599530145a01f09a4a191e2dd5b6698f83cb70",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.Http.Json.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.HttpListener.dll",
+    "size": 534312,
+    "sha256": "400c2e9e9de8515bb1ae59e082a24b3dc7b827faf55d5753d2142c01f857a25c",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.HttpListener.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.Mail.dll",
+    "size": 481104,
+    "sha256": "69180f8c7975c12694c87c05e5a568d1f06b14ebe0c4dc0a3a03e6ccfc2c416c",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.Mail.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.NameResolution.dll",
+    "size": 124712,
+    "sha256": "d7491f025b30dcda83b9ca55d0ad602aad7d9daf3eb82fea96373a16a3a10f32",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.NameResolution.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.NetworkInformation.dll",
+    "size": 157480,
+    "sha256": "5a60e9b537bd80e6b49f236af30414f39ce4e7d46338edd7d21cf9bae9acf4fc",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.NetworkInformation.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.Ping.dll",
+    "size": 91984,
+    "sha256": "6787e2be51db840a02defa646a89aae45eaff4c03dac1eb0909823516016c133",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.Ping.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.Primitives.dll",
+    "size": 210728,
+    "sha256": "d3a75ffad3bb8289710e4c5701430d59fc13c05c98792b8f267fe0a23feb07a0",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.Primitives.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.Quic.dll",
+    "size": 358184,
+    "sha256": "af1318d32b4a3445eaf973f0d02b9b9bfb6bdabdef57c40a06772b3c8c2166a2",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.Quic.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.Requests.dll",
+    "size": 374568,
+    "sha256": "4ca9b2cd6f913aaa8ecdae51108b33953a66900c4685e067abb3908826c26302",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.Requests.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.Security.dll",
+    "size": 665384,
+    "sha256": "fbb33c7c20432b4403d5a39e47d9d9dc37a6b126f1e4baab9d2b4964df1e91b9",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.Security.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.ServerSentEvents.dll",
+    "size": 83752,
+    "sha256": "b969a28ad77b0569e2c9c3284a87c598d200564f003ca4c5664dd3d47b10d012",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.ServerSentEvents.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.ServicePoint.dll",
+    "size": 15144,
+    "sha256": "84776fbd0ab6c7c1c03268cf70dd64698f2b9b8c296a07b5dfb6f166b6303e9e",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.ServicePoint.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.Sockets.dll",
+    "size": 530216,
+    "sha256": "ce59743de55623982980e724937a26a63056ecde915339c2d0f664cd03f0726f",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.Sockets.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.WebClient.dll",
+    "size": 165672,
+    "sha256": "48eb56700d180dce37e845ab3203194fc85bb7c168166aaf90bc6b790336065b",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.WebClient.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.WebHeaderCollection.dll",
+    "size": 63272,
+    "sha256": "444d4f3c425cfe25a6be30dc76a0908547c948036badd30662b5406916b4a626",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.WebHeaderCollection.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.WebProxy.dll",
+    "size": 42792,
+    "sha256": "0ccf497a165ea1383df6a9f2694ca89cc93794cd0b58f90a654b4b81758c5568",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.WebProxy.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.WebSockets.Client.dll",
+    "size": 104272,
+    "sha256": "a80a058a8ceb036ac0e9ca648f111beaabe0eb486e8ed3fc74fbc2a112884026",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.WebSockets.Client.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Net.WebSockets.dll",
+    "size": 243496,
+    "sha256": "7adbc630bcbd6d3407a746fadb6f10c2a785e900cd8d2b00a929ecf94a6a8e2a",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Net.WebSockets.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Numerics.dll",
+    "size": 15144,
+    "sha256": "737e6d0a72684cd584547baa20720c65144754897036dcacca42218e96ce2259",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Numerics.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Numerics.Vectors.dll",
+    "size": 15656,
+    "sha256": "0fc235b05f37954dde9bc9e9e402c75e315c53f884e65dfb68da1f29c51be255",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Numerics.Vectors.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.ObjectModel.dll",
+    "size": 79656,
+    "sha256": "227e7d57538bdbed8ca4e2371bb3cf784fa46cdd4cc66eefd567c53e1e42af51",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.ObjectModel.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Private.CoreLib.dll",
+    "size": 16033616,
+    "sha256": "d13612758547cc809930abb1c3ed60e147576b9d6805d4484c9778952b778a23",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Private.CoreLib.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Private.DataContractSerialization.dll",
+    "size": 2062120,
+    "sha256": "8995b42560d31bfd47eaaec8339c17a48350333a0ca7d4ab31687725f32d452b",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Private.DataContractSerialization.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Private.Uri.dll",
+    "size": 255784,
+    "sha256": "b6056936bd866ad12f654052bfbce23cdeba365981dfc3521cd2792ee1a04f07",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Private.Uri.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Private.Xml.dll",
+    "size": 7788328,
+    "sha256": "45aea19a4123fae54be714592abe98bf3189b7c0697ae37908cd7ae44e6c3e62",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Private.Xml.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Private.Xml.Linq.dll",
+    "size": 390992,
+    "sha256": "b130b4a477b018a465e0384d3c2c75bc3b6d17a8b0fd364aabd7719b6a9bc38d",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Private.Xml.Linq.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Reflection.DispatchProxy.dll",
+    "size": 75560,
+    "sha256": "892bcca05a870406e3a4f42a979dffb0a72a53e36dcdb8717266d687dd1a292f",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Reflection.DispatchProxy.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Reflection.dll",
+    "size": 16168,
+    "sha256": "6fd3ec40a7b895f358b188bed4988f54471006bbd7a99bc2b51ca1d1687e27dd",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Reflection.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Reflection.Emit.dll",
+    "size": 309072,
+    "sha256": "3bf8bd522ea50b91e299d606917d26b351fb293c417fe8a5328e7449539e3227",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Reflection.Emit.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Reflection.Emit.ILGeneration.dll",
+    "size": 15696,
+    "sha256": "641fa6c825a620b8c661e95aab3f75f4baaaf3d58d1456f5f1579e19da4e49cb",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Reflection.Emit.ILGeneration.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Reflection.Emit.Lightweight.dll",
+    "size": 15656,
+    "sha256": "c730d78f21f2d2ea97dcc910bf3c4d7afa6ca1db99de90d764cd8b99a5240b3e",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Reflection.Emit.Lightweight.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Reflection.Extensions.dll",
+    "size": 15144,
+    "sha256": "e3f6515efa85293687f29e6eacf903d777fda2fa1528e13c8753603a164155d7",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Reflection.Extensions.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Reflection.Metadata.dll",
+    "size": 1156904,
+    "sha256": "2400c28cf077bfcc028922caf26d2b4c2ecf72bba5a153f39c1cc3fe406c63d2",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Reflection.Metadata.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Reflection.Primitives.dll",
+    "size": 15656,
+    "sha256": "4d5110183f9b41b8c888f12a79176af444502a93a0c26ba286a9380d7a2a487e",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Reflection.Primitives.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Reflection.TypeExtensions.dll",
+    "size": 42792,
+    "sha256": "87c87a9e9f992caef39b6f4d54ef1515191048c8e085d90b5e824ee6146969e2",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Reflection.TypeExtensions.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Resources.Reader.dll",
+    "size": 15144,
+    "sha256": "61a1299a0ae9c12488b9744a86ebf80b61bebf132dc5c9693653444203be60cd",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Resources.Reader.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Resources.ResourceManager.dll",
+    "size": 15656,
+    "sha256": "deba2f51a1b457b337456c096d227b2e8c4ab3b212f4d0b7a90750841b6a1e81",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Resources.ResourceManager.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Resources.Writer.dll",
+    "size": 50984,
+    "sha256": "f5ecc3f737f0406d6965d476de93d1525caa563b36398b25f0d8dadfc8a3a84e",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Resources.Writer.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.CompilerServices.Unsafe.dll",
+    "size": 15184,
+    "sha256": "6daf01aa1b6f12d382575830e70c87fc8ae6faeb6953aa9b74ac1acc2eb9cde3",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.CompilerServices.Unsafe.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.CompilerServices.VisualC.dll",
+    "size": 30544,
+    "sha256": "ba00704170003ae7525e6f08aeac2d1e8ba0735e5dc6a82fc537c1f5990821f7",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.CompilerServices.VisualC.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.dll",
+    "size": 44840,
+    "sha256": "6a8ea7e045b0483fa390b62142151b6c7801071dd9c4dfe245c52d648de48dae",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.Extensions.dll",
+    "size": 17704,
+    "sha256": "65c09f5fde0c7bd89c4a9fcbb3ad779700739f48f904a291fe1f451df6980ddc",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.Extensions.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.Handles.dll",
+    "size": 15696,
+    "sha256": "e8c3b94d55d91f1d8b89eee46331075649fefb3ae2a549982808ffb3b914c9b0",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.Handles.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.InteropServices.dll",
+    "size": 112424,
+    "sha256": "11a685279b8f4874d48ec19d343122d68e125a6eefec02f15677d3a9d63ea9e6",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.InteropServices.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.InteropServices.JavaScript.dll",
+    "size": 51024,
+    "sha256": "be45d4d7dfaee1cef31069d7a5873b6f669ad35915c896f5cf0452bb71721bce",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.InteropServices.JavaScript.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.InteropServices.RuntimeInformation.dll",
+    "size": 15656,
+    "sha256": "70eeeb3daa02752d515037540e2c9f88dfdafcbff340a97282cc56f77a98e92e",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.InteropServices.RuntimeInformation.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.Intrinsics.dll",
+    "size": 17192,
+    "sha256": "3f5567d0ce8fbd0751796c22ee448e6027d2a6bb42e93acfd17bab9c5f9ea4ed",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.Intrinsics.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.Loader.dll",
+    "size": 15656,
+    "sha256": "12184de17740ff18087b29610fb85225ed31cab189e6b7d6222cbc54dc4b9935",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.Loader.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.Numerics.dll",
+    "size": 354088,
+    "sha256": "7aab128409370a428a809695dd52e69b9f4268d1d5f97c489970b9bdab6dff10",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.Numerics.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.Serialization.dll",
+    "size": 17192,
+    "sha256": "2d0a67738d526a979a7343044d93fa3e1ab89261d318e2d9482acc1e0653f4c6",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.Serialization.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.Serialization.Formatters.dll",
+    "size": 124712,
+    "sha256": "5077cd73216ff66a4d2e075b181f1e70f7522dcdefe3f52cd563591d7361f1f2",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.Serialization.Formatters.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.Serialization.Json.dll",
+    "size": 15656,
+    "sha256": "2905c4012cd95350e29e483e17ddff908e76c240830e2536ac43f6df860fa954",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.Serialization.Json.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.Serialization.Primitives.dll",
+    "size": 38696,
+    "sha256": "472132b8080ccf8b1a7f64f53013848798a47c9bfa0f484db94b57a2d884f4f5",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.Serialization.Primitives.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Runtime.Serialization.Xml.dll",
+    "size": 16680,
+    "sha256": "5c74b859eef71850f12450fcbe88a987bf35efd14b879cdbe25ad0e5fbea7f7d",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Runtime.Serialization.Xml.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.AccessControl.dll",
+    "size": 227112,
+    "sha256": "da78692b41395f866319fdaca103cd3420bba7749dbeb90ba1ca6c32faefe296",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.AccessControl.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.Claims.dll",
+    "size": 100136,
+    "sha256": "011c82473141147a3807b17a4cf815a473c3b7e6541e6b7bb226ea280f862da7",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Claims.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.Cryptography.Algorithms.dll",
+    "size": 17192,
+    "sha256": "07278a68b8ecd55e19dbf8ceb3a78bc1ea09256ef5d4135c227429634d92c727",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Cryptography.Algorithms.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.Cryptography.Cng.dll",
+    "size": 16168,
+    "sha256": "c5ba0e82fd11c8bcc96257890629f9e2deefefebe69e4a14dc75b31af6b84a25",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Cryptography.Cng.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.Cryptography.Csp.dll",
+    "size": 16168,
+    "sha256": "8b66ae9f78addf1dee4fd520b113e2ed510e923d9f4128d4f4dd6b24b0a05f79",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Cryptography.Csp.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.Cryptography.dll",
+    "size": 2549544,
+    "sha256": "bcde2eeddffb4b7fccc219c0291bf1d1c24bde9825bec2c30d46a2d03a46f6df",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Cryptography.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.Cryptography.Encoding.dll",
+    "size": 15656,
+    "sha256": "5788c2d633a07379bcf6e48cca41af2b027a98b644ce5fa2587d1f81e4155654",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Cryptography.Encoding.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.Cryptography.OpenSsl.dll",
+    "size": 15656,
+    "sha256": "7e973cfe1b976fece324d6c6742a1c632444cfeb5d51986a46574cc6c7b4683d",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Cryptography.OpenSsl.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.Cryptography.Primitives.dll",
+    "size": 15656,
+    "sha256": "32204a28e63b22ea5d914dfb5738e6d06ef223b5ad9b6aec16d2f15d800b731c",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Cryptography.Primitives.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.Cryptography.X509Certificates.dll",
+    "size": 16680,
+    "sha256": "b5f2227f81681bb106e60e49561a3d0b3e670987264789f82ccbf49b2c9b7725",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Cryptography.X509Certificates.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.dll",
+    "size": 18216,
+    "sha256": "1b7d57ace9b2b1bae68af0c2fe48a754fbd5884e4f2d69181bc8d1b6c8aba569",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.Principal.dll",
+    "size": 15144,
+    "sha256": "29f971eaf1e220782c26d9462ba04a03610af162cbbca909652dd6df61aaf6eb",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Principal.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.Principal.Windows.dll",
+    "size": 178000,
+    "sha256": "2302a4a409591ce59a57e33eeabd9f82a0ca7b3887ec11f579c93b6bf5d75224",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.Principal.Windows.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Security.SecureString.dll",
+    "size": 15696,
+    "sha256": "dc767626a3ab7387feb8c9b35cf5c52d45e598ac5abe446e258f7430cf6f9093",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Security.SecureString.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.ServiceModel.Web.dll",
+    "size": 16680,
+    "sha256": "eb9acaa46f870a7c7583a6db4afd7e866fdbc7e996a048198f47923b4b5c8733",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.ServiceModel.Web.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.ServiceProcess.dll",
+    "size": 15656,
+    "sha256": "99002c37ede03fe628a665c5f14e2216faa98d6639a28bf4390f959d5e341e97",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.ServiceProcess.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Text.Encoding.CodePages.dll",
+    "size": 861992,
+    "sha256": "ca2787f6a96ffff9d343d4414c65884b3de777c3b0be8aaaede9b7f3906e8ea2",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Text.Encoding.CodePages.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Text.Encoding.dll",
+    "size": 15656,
+    "sha256": "6e2e78ab945480208ac75eae3119e39cc287b4e073ce43c95fbdab02a7e3e13f",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Text.Encoding.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Text.Encoding.Extensions.dll",
+    "size": 15656,
+    "sha256": "d6c96a1205ff82729d99f0239714f5569950bb8e674b8de447977664f544a483",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Text.Encoding.Extensions.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Text.Encodings.Web.dll",
+    "size": 124712,
+    "sha256": "8a945cb3779ddaabb06c7da26c01ca438d6d66d1ac33dc27b73e35b04501ce55",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Text.Encodings.Web.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Text.Json.dll",
+    "size": 1890088,
+    "sha256": "e80afb8c02be74bed4bf51616fd1e796e516823d77cc58261f8727c06624d675",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Text.Json.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Text.RegularExpressions.dll",
+    "size": 1034024,
+    "sha256": "0f8447948f54dc4caac361b0936779b01a73bbe74e91e70f84f416f3954b14c6",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Text.RegularExpressions.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Threading.AccessControl.dll",
+    "size": 75560,
+    "sha256": "4ff7ac4a24cdc27c33d663ca998069f498b4bf36c6753a3d367a3714c503b039",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Threading.AccessControl.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Threading.Channels.dll",
+    "size": 157480,
+    "sha256": "e1c1bc4f6e47cca2809f9b61f0e7ddcb236f6edaa139f22ed6651e5ce2a661df",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Threading.Channels.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Threading.dll",
+    "size": 83752,
+    "sha256": "34e3b89181fce042b7378381ccfe18f1856033c510e31f919420d5b043f49e65",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Threading.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Threading.Overlapped.dll",
+    "size": 15656,
+    "sha256": "3454482822ef85809b6ac82d893f91c59d00c5f9bac80b974d48c9557bc710ae",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Threading.Overlapped.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Threading.Tasks.Dataflow.dll",
+    "size": 472912,
+    "sha256": "ed85291e1d9462b92ac78e3bad7e3862029c5ddf30baeb2856632171ed93fe10",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Threading.Tasks.Dataflow.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Threading.Tasks.dll",
+    "size": 16680,
+    "sha256": "2cc8da80b1317cc395117e757ed96d1ebbe0c1e1a01b983720d857b1be8c4005",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Threading.Tasks.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Threading.Tasks.Extensions.dll",
+    "size": 15656,
+    "sha256": "32aa45817dcbdb225877caa70d8b6df59c1d5f27e19b789ac70ec18956af6252",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Threading.Tasks.Extensions.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Threading.Tasks.Parallel.dll",
+    "size": 132904,
+    "sha256": "b2d1b8c21d61327bf66c55e8e599edd94077c5ba555a3ab770ce5b61dfe84c4c",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Threading.Tasks.Parallel.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Threading.Thread.dll",
+    "size": 15656,
+    "sha256": "2763336d50081c7a93f6c49f32b14eb9e839b7c966fb67988ff0a3d80c60a8f9",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Threading.Thread.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Threading.ThreadPool.dll",
+    "size": 15656,
+    "sha256": "465facac74d098c60b4078112f92c2f62248651369dceb8f779ded2b900ce518",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Threading.ThreadPool.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Threading.Timer.dll",
+    "size": 15184,
+    "sha256": "ca708761d1be2dca704b93fe12e8770e3acc0ca7e12d89d50e2b81d8372f1333",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Threading.Timer.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Transactions.dll",
+    "size": 16680,
+    "sha256": "952fc7710c3b4a372116d847541a4a336090906687589c8b7e26cbde77f461b9",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Transactions.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Transactions.Local.dll",
+    "size": 640808,
+    "sha256": "adff949f6ab278c77be95d5964fe7c7ed121a0e01346e4066774bd8fb60cfa09",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Transactions.Local.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.ValueTuple.dll",
+    "size": 15656,
+    "sha256": "465b003561e5f59269bdef84f4b6e928044c3023ca63aeb6107c33f0c4865e44",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.ValueTuple.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Web.dll",
+    "size": 15144,
+    "sha256": "31a309e4ca13d66b78b852fb00787476de8124957d0a88f2017c84914cbaf460",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Web.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Web.HttpUtility.dll",
+    "size": 63312,
+    "sha256": "d9cf20df717d21b0442f4caa49ff313e1ccb7b28e89754b5f109daa7c155e470",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Web.HttpUtility.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Windows.dll",
+    "size": 15696,
+    "sha256": "f3c95cfdddeed35fd01da9978048f2acf0329bc20ce680a8108196c77d24a6dc",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Windows.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Xml.dll",
+    "size": 23336,
+    "sha256": "ded6dab801b162b06af433dc41761debeb26946d748440d8a90b1b22e64a5a37",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Xml.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Xml.Linq.dll",
+    "size": 15656,
+    "sha256": "48ceba6c761ab5a4684e220fde6dad494dd33659b926ae7170175116c6f3819b",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Xml.Linq.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Xml.ReaderWriter.dll",
+    "size": 21800,
+    "sha256": "90decfa7f4dde3dd0e2df3a5392c6aea2ae2a9d166588191b58864d919513c37",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Xml.ReaderWriter.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Xml.Serialization.dll",
+    "size": 16168,
+    "sha256": "0ccd0f424152e315ab80a0d048b5a7191a8193de82e53efb30bc493afc64787e",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Xml.Serialization.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Xml.XDocument.dll",
+    "size": 15696,
+    "sha256": "b021eb4b1085c41d144d1b55eb759cdc22e7100e8aae3e86dbb5726b4757dfb4",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Xml.XDocument.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Xml.XmlDocument.dll",
+    "size": 15696,
+    "sha256": "d5b910cdba6069edb10f764456840a4beb4f1440d185675ab684293da857df98",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Xml.XmlDocument.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Xml.XmlSerializer.dll",
+    "size": 17744,
+    "sha256": "407bc365ce3c741fd363b8a3b7f4f06fff8b56d93f92ea4ec0b5310747ea6c07",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Xml.XmlSerializer.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Xml.XPath.dll",
+    "size": 15696,
+    "sha256": "c6476845e3bb404c65fc8cd5cee76f93c9813b7909ec88d19e2740ed70869d5c",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Xml.XPath.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/System.Xml.XPath.XDocument.dll",
+    "size": 30544,
+    "sha256": "fab3eb434db75d166c60e73453d826b8a801d928b2354d212254adcad6a90f67",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/System.Xml.XPath.XDocument.dll"
+  },
+  {
+    "path": "shared/Microsoft.NETCore.App/10.0.16/WindowsBase.dll",
+    "size": 16168,
+    "sha256": "f6e4f721d7a5a59be06fb7365585404686da8cfb875a40b3960874e14932cf3b",
+    "package": "base",
+    "member": "runtimes/win-x64/lib/net10.0/WindowsBase.dll"
+  }
+]

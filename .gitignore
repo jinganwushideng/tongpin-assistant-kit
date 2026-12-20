@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.zip
+*.gz
+*.exe
+*.dll
+*.key
+*.pfx
+*.log
+/stage*/
+/dist*/
+/inputs*/

@@ -1,0 +1,33 @@
+{
+  "version": "10.0.16",
+  "rid": "win-x64",
+  "privateFolder": "runtime/dotnet-10.0.16-win-x64",
+  "minimumPatch": 16,
+  "official": {
+    "file": "aspnetcore-runtime-10.0.16-win-x64.zip",
+    "sha512": "f269067d5c062825b6fde8a098fe04454827dc33f61a553214526b436199d717dd800e601e4c357deb49662614ce30a1cc7e809b6d12ee0e6c8bacf94beb6c8f",
+    "size": 48560117,
+    "urls": [
+      "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.16/aspnetcore-runtime-10.0.16-win-x64.zip",
+      "https://dotnetcli.blob.core.windows.net/dotnet/aspnetcore/Runtime/10.0.16/aspnetcore-runtime-10.0.16-win-x64.zip",
+      "https://dotnetcli.azureedge.net/dotnet/aspnetcore/Runtime/10.0.16/aspnetcore-runtime-10.0.16-win-x64.zip"
+    ]
+  },
+  "huawei": {
+    "base": {
+      "url": "https://repo.huaweicloud.com/artifactory/api/nuget/v3/nuget-remote/microsoft.netcore.app.runtime.win-x64/10.0.16/microsoft.netcore.app.runtime.win-x64.10.0.16.nupkg",
+      "size": 39991624,
+      "sha512": "827548a84efcc434130d8be0b4f997783df862f3133ac344df53059a76130370be5ad7d6f3d64e75a35a4ac038e2ae5d289c3112dc72d562a0561250985c56f4",
+      "nugetUrl": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.win-x64/10.0.16/microsoft.netcore.app.runtime.win-x64.10.0.16.nupkg"
+    },
+    "asp": {
+      "url": "https://repo.huaweicloud.com/artifactory/api/nuget/v3/nuget-remote/microsoft.aspnetcore.app.runtime.win-x64/10.0.16/microsoft.aspnetcore.app.runtime.win-x64.10.0.16.nupkg",
+      "size": 12809343,
+      "sha512": "08c7076496a032763811b821b16dc65e81a3e4d55bc6a12928045258f5e7168c99028806ac7b136f474947a8b0244524874d82e43aa1a8dbb5adbd68679eb99f",
+      "nugetUrl": "https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.win-x64/10.0.16/microsoft.aspnetcore.app.runtime.win-x64.10.0.16.nupkg"
+    }
+  },
+  "fileManifestSha256": "ad39edf07413a3629b157fdafdab1d5d8e39390337b7f6555fc55a6608291709",
+  "fileCount": 339,
+  "unpackedSize": 110645650
+}

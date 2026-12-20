@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "product": "tongpin-win-x64",
+  "version": "0.7.8.1",
+  "edition": "full",
+  "buildId": "0.7.8.1-292110d0908d",
+  "tag": "v0.7.8.1",
+  "baseUrl": "https://github.com/jinganwushideng/tongpin-assistant-kit/releases/download/v0.7.8.1/",
+  "upstream": {
+    "sourceSha256": "df38f5b46ceca9a86bf881183d8b41a47cf5397149248d52fa9365690a7ad528",
+    "winSha256": "a5b7ca00a42fe36f6dac54345b11c96442290ebaf13605098476bb5f1c75c177"
+  },
+  "protocol": 1,
+  "hostSigningRequired": true,
+  "needsHostTest": true,
+  "voiceBundled": false,
+  "runtimeVersion": "10.0.16",
+  "runtimeFolder": "runtime/dotnet-10.0.16-win-x64",
+  "module": {
+    "file": "tongpin-module-157d00d7e810d4a76f5de9b4109230b8e55b4ef4ced3e2a4cbef32b1fd20144b.gz",
+    "size": 5116511,
+    "sha256": "157d00d7e810d4a76f5de9b4109230b8e55b4ef4ced3e2a4cbef32b1fd20144b",
+    "release": "0.7.8.1",
+    "manifestHash": "35f4b408b8e081d3453dd2fa42460e4448d92a7fc83237ae04b6802ef8f00622"
+  },
+  "runtime": {
+    "file": "tongpin-runtime-c25e0dc3ceabd727d94c1458b8a81f3809a79820b7f0e81ef515821c80889546.gz",
+    "size": 48062967,
+    "sha256": "c25e0dc3ceabd727d94c1458b8a81f3809a79820b7f0e81ef515821c80889546",
+    "release": "0.7.8.1",
+    "manifestHash": "ad39edf07413a3629b157fdafdab1d5d8e39390337b7f6555fc55a6608291709"
+  },
+  "checks": {
+    "file": "full.json",
+    "size": 8543,
+    "sha256": "35f4b408b8e081d3453dd2fa42460e4448d92a7fc83237ae04b6802ef8f00622"
+  },
+  "archives": [
+    {
+      "file": "DeadlockTranslate-source-0.7.8.1.zip",
+      "size": 20632942,
+      "sha256": "df38f5b46ceca9a86bf881183d8b41a47cf5397149248d52fa9365690a7ad528"
+    },
+    {
+      "file": "Tongpin-0.7.8.1-Windows-x64.zip",
+      "size": 5217959,
+      "sha256": "5c0543bdbb608ba96ee26d3d9452546d036452fb26bb0b864c5e500e8594846c"
+    }
+  ]
+}
