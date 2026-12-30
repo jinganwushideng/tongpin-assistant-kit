@@ -2,7 +2,7 @@
 import time
 import argparse, gzip, hashlib, json, re, shutil, tempfile, urllib.request, zipfile
 from pathlib import Path
-from build import ROOT, SLUG, digest, require, safe_path
+from build import ROOT, SLUG, digest, embedded_terms, require, safe_path
 
 def validate_blob(path, meta, folder, expected):
     with gzip.open(path,'rb') as gz:
@@ -55,6 +55,9 @@ def stage(args):
         validate_blob(files/m['runtime']['file'],m['runtime'],safe_path(dest,m['runtimeFolder']),runtime)
         module = dest/'modules/full'
         validate_blob(files/m['module']['file'],m['module'],module,meta)
+        if 'chatTerms' in m:
+            embedded_terms((module/'DeadlockTranslate.dll').read_bytes(), m['chatTerms'])
+            print('Verified embedded chat lexicon:', m['chatTerms']['rows'], 'rows')
         package = files/f'Tongpin-{v}-Windows-x64.zip'
         with zipfile.ZipFile(package) as z:
             require(z.read('checks/full.json')==meta,'different ZIP manifest')

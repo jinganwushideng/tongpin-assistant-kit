@@ -6,12 +6,12 @@
 
 ## 先跑一次本机验证
 
-在 Windows x64 上准备 Git、Python 3.11 或更高版本和 Node.js。以下命令固定到 0.7.8.1，无需 GitHub 登录、管理员权限、游戏或翻译服务密钥。
+在 Windows x64 上准备 Git、Python 3.11 或更高版本和 Node.js。以下命令固定到 0.7.9，无需 GitHub 登录、管理员权限、游戏或翻译服务密钥。
 
 ~~~powershell
-git clone --branch v0.7.8.1 --depth 1 https://github.com/jinganwushideng/tongpin-assistant-kit.git
+git clone --branch v0.7.9 --depth 1 https://github.com/jinganwushideng/tongpin-assistant-kit.git
 cd tongpin-assistant-kit
-python tools/stage.py --version 0.7.8.1 --out stage
+python tools/stage.py --version 0.7.9 --out stage
 node stage/electron/smoke.cjs
 ~~~
 
@@ -23,16 +23,18 @@ node stage/electron/smoke.cjs
 
 | 所需文件 | 用法 |
 |---|---|
-| [模块 ZIP](https://github.com/jinganwushideng/tongpin-assistant-kit/releases/download/v0.7.8.1/Tongpin-0.7.8.1-Windows-x64.zip) | 打开 modules/full，整目录取用。含许可和 Electron 示例，另备运行库 |
-| [版本清单](versions/0.7.8.1/manifest.json) | 解析 module、runtime、archives 及校验值，按 baseUrl 和 file 下载 |
+| [模块 ZIP](https://github.com/jinganwushideng/tongpin-assistant-kit/releases/download/v0.7.9/Tongpin-0.7.9-Windows-x64.zip) | 打开 modules/full，整目录取用。含许可和 Electron 示例，另备运行库 |
+| [版本清单](versions/0.7.9/manifest.json) | 解析 module、runtime、archives 及校验值，按 baseUrl 和 file 下载 |
 | tongpin-module-*.gz | 已按协议 1 封装的翻译模块，可直接作为宿主打包输入 |
 | tongpin-runtime-*.gz | .NET 及 ASP.NET Core 10.0.16 x64。已验证同一文件清单时可复用 |
 | full.json、SHA256SUMS.txt | 模块文件清单及附件摘要 |
 | DeadlockTranslate-source-*.zip | 与该构建对应的同频源代码 |
 
-### 从 0.7.6.3 升级
+### 从 0.7.8.1 升级
 
-本版构建号为 **0.7.8.1-292110d0908d**。模块新增英雄纠错、术语图标和首次设置资源，请使用完整清单，不要只替换后台或 VPK。此包沿用独立运行库布局，不含可选语音工作进程。独立安装器的 Steam 历史清理功能不随嵌入包执行。
+本版构建号为 **0.7.9-ecbfd190ffaf**。聊天词库随后台内嵌，新增英雄别称和预览，并改进了发送状态检查与设置页恢复。纯 API 模式和本机 Codex CLI 由用户自行启用。请整体更新模块，重新部署同版 VPK，保留玩家设置和自定义词条。
+
+运行库文件清单与 0.7.8.1 相同。逐文件校验通过后可复用现有运行库。模块不含可选语音工作进程，宿主继续负责更新签名、联调和回退。独立安装器的启动项调整不会随嵌入包执行。
 
 ### 跟进后续更新
 

@@ -13,6 +13,8 @@ $version = Read-Host '输入新完整版版本号，不带 v'
 
 脚本从同频正式 Release 获取两份上游 ZIP 的 SHA-256，下载与校验源码、Windows 包和锁定的官方运行库。可用 -Inputs 指定本地 ZIP 文件夹，用 -RuntimeZip 指定已下载的官方运行库，用 -OfflineNuGet 使用本机依赖缓存。仍会向 GitHub 核对上游发布记录。
 
+从完整版 0.7.9 起，构建脚本按上游 package-manifest.json 的 chatTerms 记录，从校验通过的同版 Windows 后台提取内嵌聊天词库，在临时源码目录中编译。构建和解包时都会核对模块 DLL 内的词库长度、行数和 SHA-256。缺失、重复或不匹配时停止构建。无需提交词库文件或使用本机游戏目录。可运行 `python -B tools/test_terms.py` 检查这条流程。
+
 发布前检查以下内容。
 
 1. 确认候选 dist 中的清单、构建号、模块变化和许可说明。核对旧版升级与宿主兼容性，记录仍需内测的项目。
@@ -25,7 +27,7 @@ $version = Read-Host '输入新完整版版本号，不带 v'
 在对应标签检出源码。已发布的清单保留了上游输入摘要。下例假定 inputs 下已有同频原版源码 ZIP、Windows ZIP 和 runtime/runtime-lock.json 指定的官方运行库 ZIP。
 
 ~~~powershell
-$m = Get-Content -Raw versions/0.7.8.1/manifest.json | ConvertFrom-Json
+$m = Get-Content -Raw versions/0.7.9/manifest.json | ConvertFrom-Json
 python tools/build.py --version $m.version --source-sha256 $m.upstream.sourceSha256 --win-sha256 $m.upstream.winSha256 --inputs inputs --runtime-zip inputs/aspnetcore-runtime-10.0.16-win-x64.zip --out dist-local
 ~~~
 

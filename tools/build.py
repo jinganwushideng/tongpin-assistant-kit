@@ -1,6 +1,6 @@
 """Build the Full embedded module from a verified pair of public upstream releases."""
 from pathlib import Path, PureWindowsPath
-import argparse, gzip, hashlib, json, os, re, shutil, subprocess, tempfile, zipfile
+import argparse, gzip, hashlib, json, os, re, shutil, subprocess, tempfile, time, zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 SLUG = 'jinganwushideng/tongpin-assistant-kit'
@@ -43,7 +43,52 @@ def unpack(archive, folder, prefix, manifest_name, version, wanted):
             require(hashlib.sha256(data).hexdigest() == item['sha256'].lower(), name)
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(data)
-    return meta['buildId']
+    return meta
+
+def embedded_terms(binary, spec):
+    """Match the length-prefixed .NET resource against the verified Full manifest."""
+    size, rows, sha = spec['bytes'], spec['rows'], spec['sha256']
+    require(type(size) is int and 0 < size <= 4_800_000 and type(rows) is int and 0 < rows <= size,
+            'invalid chat terms size or row count')
+    require(re.fullmatch('[0-9a-f]{64}', sha), 'invalid chat terms digest')
+    marker = size.to_bytes(4, 'little')
+    start, result = 0, None
+    while True:
+        offset = binary.find(marker, start)
+        if offset < 0:
+            break
+        start = offset + 1
+        end = offset + 4 + size
+        if end > len(binary):
+            continue
+        chunk = memoryview(binary)[offset+4:end]
+        if hashlib.sha256(chunk).hexdigest() == sha:
+            require(result is None, 'ambiguous embedded chat terms')
+            result = bytes(chunk)
+    require(result is not None, 'missing or changed embedded chat terms')
+    require(result.endswith(b'\n') and result.count(b'\n') == rows, 'wrong chat terms row count')
+    return result
+
+def restore_terms(win, version, project, meta):
+    spec = meta.get('chatTerms')
+    if spec is None:
+        # Earlier upstream builds had no embedded message lexicon.
+        require('MessageTerms.tsv' not in (project/'src/Bridge/Bridge.csproj').read_text('utf-8-sig'),
+                'Full package is missing chatTerms metadata')
+        return
+    name = 'DeadlockTranslate.exe'
+    rows = [item for item in meta['files'] if item['file'] == name]
+    require(len(rows) == 1, 'expected one Full backend')
+    with zipfile.ZipFile(win) as z:
+        binary = z.read(f'DeadlockTranslate-{version}/'+name)
+    require(len(binary) == rows[0]['bytes'] and hashlib.sha256(binary).hexdigest() == rows[0]['sha256'],
+            'Full backend checksum mismatch')
+    terms = embedded_terms(binary, spec)
+    target = project/'artifacts/chat/MessageTerms.tsv'
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with target.open('xb') as f:
+        f.write(terms)
+    return spec
 
 def pack_blob(kind, manifest, folder, output, version):
     raw = manifest.read_bytes()
@@ -63,6 +108,23 @@ def pack_blob(kind, manifest, folder, output, version):
     blob.rename(final)
     return dict(**info(final), release=version, manifestHash=digest(manifest))
 
+def publish_backend(project, command):
+    """Keep the same build tree while a Windows scanner releases a new DLL."""
+    for attempt in range(24):
+        run = subprocess.run(command, cwd=project, stdout=subprocess.PIPE,
+                             stderr=subprocess.STDOUT, timeout=900,
+                             env={**os.environ, 'DOTNET_CLI_UI_LANGUAGE': 'en-US'})
+        output = run.stdout.decode('utf-8', 'replace')
+        if output:
+            print(output, end='', flush=True)
+        if run.returncode == 0:
+            return
+        sharing = any(code in output for code in
+                      ('0x80070020', 'being used by another process', '正在使用此文件'))
+        if not sharing or attempt == 23:
+            run.check_returncode()
+        time.sleep(min(20, 2 * (attempt + 1)))
+
 def build(args, work):
     version = args.version
     require(re.fullmatch(r'\d+\.\d+\.\d+(?:\.\d+)?', version), 'invalid Full version')
@@ -73,12 +135,14 @@ def build(args, work):
     out.mkdir(parents=True, exist_ok=False)
     project, kit = work/'project', work/'kit'
     module = kit/'modules/full'
-    build_id = unpack(src, project, '', 'SOURCE-MANIFEST.json', version,
+    source_meta = unpack(src, project, '', 'SOURCE-MANIFEST.json', version,
         lambda n: n.startswith(('src/Bridge/', 'src/Shared/', 'src/Installer/FirstSetupDesktopLauncher.cs')))
+    build_id = source_meta['buildId']
     files = ('build-info.json', 'pairing.key', 'dlt_translate_dir.vpk', 'LICENSE', 'NOTICE', 'THIRD-PARTY-NOTICES.md')
     verified = unpack(win, module, f'DeadlockTranslate-{version}/', 'package-manifest.json', version,
         lambda n: n in files or n.startswith(('data/', 'wwwroot/', 'LICENSES/')))
-    require(build_id == verified == json.loads((module/'build-info.json').read_bytes())['buildId'], 'mixed builds')
+    require(build_id == verified['buildId'] == json.loads((module/'build-info.json').read_bytes())['buildId'], 'mixed builds')
+    chat = restore_terms(win, version, project, verified)
     require(build_id in (project/'src/Bridge/BuildInfo.Generated.cs').read_text('utf-8-sig'), 'wrong backend')
     for n in (*files[3:], 'LICENSES'):
         (module/n).rename(kit/n)
@@ -100,15 +164,18 @@ def build(args, work):
         '</PropertyGroup></Project>', encoding='utf-8')
     if args.offline:
         (project/'NuGet.Config').write_text('<configuration><packageSources><clear /></packageSources></configuration>')
-    subprocess.run(['dotnet','publish','src/Bridge','-c','Release','--self-contained','false',
+    publish_backend(project, ['dotnet','publish','src/Bridge','-c','Release','--self-contained','false',
         '-p:UseAppHost=true','-p:PublishSingleFile=false','-p:DebugType=None','-p:LiteEdition=false',
-        '-p:Version='+version, '-o',str(work/'published'),'-v','quiet'], cwd=project, check=True)
+        '-p:Version='+version, '-o',str(work/'published'),'-v','quiet'])
     for f in (work/'published').iterdir():
         if f.is_file() and f.suffix.lower() in ('.exe','.dll','.config','.json'):
             shutil.copy2(f, module/f.name)
     for name in ('DeadlockTranslate.exe','DeadlockTranslate.dll','DeadlockTranslate.runtimeconfig.json',
                  'data/terms.json','wwwroot/index.html',*files[:3]):
         require((module/name).is_file(), name)
+    if chat:
+        embedded_terms((module/'DeadlockTranslate.dll').read_bytes(), chat)
+        print('Verified embedded chat lexicon:', chat['rows'], 'rows')
     assets = [dict(path=f.relative_to(module).as_posix(), size=f.stat().st_size, sha256=digest(f))
               for f in sorted(module.rglob('*')) if f.is_file()]
     check = kit/'checks/full.json'
@@ -133,6 +200,8 @@ def build(args, work):
         protocol=1,hostSigningRequired=True,needsHostTest=True,voiceBundled=False,
         runtimeVersion=lock['version'],runtimeFolder=lock['privateFolder'],
         module=module_info,runtime=runtime_info,checks=info(out/'full.json'),archives=[info(source),info(archive)])
+    if chat:
+        data['chatTerms'] = chat
     write_json(out/'manifest.json',data)
     (out/'SHA256SUMS.txt').write_text(''.join(f'{digest(p)}  {p.name}\n' for p in sorted(out.iterdir())),encoding='utf-8',newline='\n')
     print(build_id,len(assets),'module files',module_info['size'],'bytes compressed')
@@ -144,5 +213,6 @@ if __name__=='__main__':
     for arg in ('inputs','runtime-zip','out'):
         parser.add_argument('--'+arg,type=Path,required=True)
     parser.add_argument('--offline',action='store_true',help='Use cached NuGet dependencies only')
-    with tempfile.TemporaryDirectory(prefix='tp-build-') as tmp:
+    # A locked temporary apphost should not conceal the actual publish result.
+    with tempfile.TemporaryDirectory(prefix='tp-build-', ignore_cleanup_errors=True) as tmp:
         build(parser.parse_args(),Path(tmp))
